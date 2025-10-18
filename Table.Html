@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My School Timetable</title>
+    <style>
+        body {
+            font-family: Poppins;
+            background: #f3e5f5;
+            text-align: center;
+            animation: fade 1.5s;
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        img {
+            width: 70px;
+            border-radius: 50%;
+            margin-top: 10px;
+            animation: spin 3s linear;
+        }
+
+        table {
+            margin: auto;
+            width: 80%;
+            border-collapse: collapse;
+            box-shadow: 0 0 15px #b388ff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            border: 1px solid #d1c4e9;
+            padding: 10px;
+            transition: 0.3s;
+        }
+
+        th {
+            background: linear-gradient(90deg, #8e24aa, #ab47bc);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f4ff;
+        }
+
+        tr:hover td {
+            background: #e1bee7;
+            color: #4a148c;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #4a148c;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #6a1b9a;
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <h1>chundikuli girl's college School</h1>
+    <h2>Grade 6 Weekly Timetable</h2>
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+        </tr>
+        <tr>
+            <td> 8.00–9.00 </td>
+            <td>Maths</td>
+            <td>English</td>
+            <td>Science</td>
+            <td>ICT</td>
+            <td>Geography</td>
+        </tr>
+        <tr>
+            <td> 9.00-11.00 </td>
+            <td>sports</td>
+            <td> Library </td>
+            <td>History</td>
+            <td>Explore and trip </td>
+            <td>Art</td>
+        </tr>
+        <tr>
+            <td> 12.00–12.30 </td>
+            <td colspan="5"><b>Break 🫖🍵🧋☕🌯</b></td>
+        </tr>
+        <tr>
+            <td> 12.35–1.30 </td>
+            <td>Tamil</td>
+            <td>Practical skills</td>
+            <td>Music</td>
+            <td> Traditional dance </td>
+            <td> Citzen ship Education </td>
+        </tr>
+    </table>
+</body>
+
+</html>
